@@ -1,0 +1,16 @@
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+pillow>=10.0
+scikit-image>=0.21
+opencv-python>=4.8
+pandas>=2.0
+tqdm>=4.66
+
+jupyter>=1.0
+ipykernel>=6.25
+
+# Optional: uncomment if your notebook uses PyTorch and you have a compatible install
+# torch>=2.1
+# torchvision>=0.16
+# torchaudio>=2.1
